@@ -1,0 +1,14 @@
+[project]
+name = "iris-classification"
+version = "0.1"
+description = "Iris classifiction exmaples usisng sklearn"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.3.5",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "matplotlib>=3.10.7",
+    "seaborn>=0.13.2",
+    "joblib>=1.5.2"
+]
